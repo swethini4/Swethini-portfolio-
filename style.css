@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+.hero {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+img {
+  border-radius: 40%;
+}
+
+.hero h3 {
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #764ba2;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #f1f1f1;
+  transform: scale(1.05);
+}
+
+.card {
+  background: white;
+  margin: 30px auto;
+  padding: 30px;
+  width: 85%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: #764ba2;
+}
+
+.education-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.edu-box {
+  flex: 1;
+  background: #f8f9ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill {
+  background: #667eea;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.skill:hover {
+  background: #764ba2;
+  transform: scale(1.1);
+}
+
+.project-box {
+  background: #f8f9ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.strengths {
+  list-style: none;
+}
+
+.strengths li {
+  padding: 8px 0;
+  position: relative;
+  padding-left: 20px;
+}
+
+.strengths li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #667eea;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #764ba2;
+  color: white;
+  margin-top: 40px;
+}
